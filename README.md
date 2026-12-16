@@ -6,7 +6,7 @@ ProjectABE is an Arduboy emulator and IDE that runs in the browser, on Windows (
 ## Development setup
 
 ```powershell
-git clone https://github.com/nanamitm/ProjectABE.git
+git clone https://github.com/nanaka5437/ProjectABE.git
 cd ProjectABE
 npm install
 ```
